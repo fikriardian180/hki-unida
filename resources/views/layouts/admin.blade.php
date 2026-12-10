@@ -123,7 +123,7 @@
     <div class="sidebar">
         <div>
             <div class="sidebar-brand">
-                <img src="{{ asset('images/logo-hki.png') }}" alt="Logo" class="brand-logo">
+                <img src="{{ asset('media/logo-hki.png') }}" alt="Logo" class="brand-logo">
                 <span>Sentra HKI Admin</span>
             </div>
             <ul class="sidebar-menu">

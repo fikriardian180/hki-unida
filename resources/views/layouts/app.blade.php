@@ -334,7 +334,7 @@
     <nav class="navbar navbar-expand-lg navbar-hw fixed-top" id="mainNav">
         <div class="container">
             <a class="hw-logo" href="{{ url('/') }}">
-                <img src="{{ asset('images/logo-hki.png') }}" alt="Logo Sentra HKI UNIDA">
+                <img src="{{ asset('media/logo-hki.png') }}" alt="Logo Sentra HKI UNIDA">
                 <span>Sentra HKI <span class="dot">UNIDA</span></span>
             </a>
 

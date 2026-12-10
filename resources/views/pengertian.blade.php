@@ -170,7 +170,7 @@
     <!-- Welcome Card Header -->
     <div class="welcome-card">
         <div class="welcome-logo-wrap">
-            <img src="{{ asset('images/gambar-ki.png') }}" alt="Ilustrasi Kekayaan Intelektual">
+            <img src="{{ asset('media/gambar-ki.png') }}" alt="Ilustrasi Kekayaan Intelektual">
         </div>
         <div class="welcome-content-wrap">
             <h2 class="page-heading">Kekayaan Intelektual (KI)</h2>

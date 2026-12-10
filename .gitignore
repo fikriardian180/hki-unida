@@ -32,3 +32,4 @@ docker-compose.override.yml
 GEMINI.md
 .dockerignore
 .gemini/
+/public/media
