@@ -123,7 +123,7 @@
     <div class="sidebar">
         <div>
             <div class="sidebar-brand">
-                <img src="{{ asset('images/logo-hki.png') }}" alt="Logo" class="brand-logo">
+                <img src="{{ asset('media/logo-hki.png') }}" alt="Logo" class="brand-logo">
                 <span>Sentra HKI Admin</span>
             </div>
             <ul class="sidebar-menu">
@@ -163,7 +163,7 @@
 
         <!-- Copyright -->
         <div class="footer-bottom">
-            <p>&copy; 2026 Sentra HKI UNIDA Gontor. All Rights Reserved. <strong>v1.2.4</strong></p>
+            <p>&copy; 2026 Sentra HKI UNIDA Gontor. All Rights Reserved. <strong>v1.2.5</strong></p>
         </div>
     </div>
 

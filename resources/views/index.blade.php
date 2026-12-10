@@ -255,7 +255,7 @@
                 <div class="col-lg-6" data-aos="fade-left" data-aos-delay="120">
                     <div class="hero-media">
                         <div class="hero-media-frame">
-                            <img src="{{ asset('images/banner1baru.jpg') }}" alt="Gedung UNIDA Gontor">
+                            <img src="{{ asset('media/banner1baru.jpg') }}" alt="Gedung UNIDA Gontor">
                         </div>
                         <div class="float-card float-card-1">
                             <span class="fc-icon"><i class="bi bi-clock-history"></i></span>
@@ -313,7 +313,7 @@
             <div class="row align-items-center g-5">
                 <div class="col-lg-5" data-aos="fade-right">
                     <div class="about-logo-card">
-                        <img src="{{ asset('images/logo-hki.png') }}" alt="Logo Sentra HKI UNIDA">
+                        <img src="{{ asset('media/logo-hki.png') }}" alt="Logo Sentra HKI UNIDA">
                         <h4 class="fw-bold mt-4 mb-1" style="color: var(--clr-primary);">Sentra HKI UNIDA Gontor</h4>
                         <p class="text-muted small mb-0">Lembaga Layanan Hak Kekayaan Intelektual</p>
                         <hr class="my-4">
@@ -460,7 +460,7 @@
                 <div class="col-6 col-md-3" data-aos="fade-up">
                     <div class="vol-card">
                         <div class="vol-img-wrap">
-                            <img src="{{ asset('images/Dian.png') }}" alt="Dian Nasrul Munif, M.Pd.">
+                            <img src="{{ asset('media/Dian.png') }}" alt="Dian Nasrul Munif, M.Pd.">
                         </div>
                         <div class="vol-overlay">
                             <div class="fw-bold font-display">Dian Nasrul Munif, M.Pd.</div>
@@ -473,7 +473,7 @@
                 <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="80">
                     <div class="vol-card">
                         <div class="vol-img-wrap">
-                            <img src="{{ asset('images/April.png') }}" alt="Aprillia Dwi Saputri, S.H.">
+                            <img src="{{ asset('media/April.png') }}" alt="Aprillia Dwi Saputri, S.H.">
                         </div>
                         <div class="vol-overlay">
                             <div class="fw-bold font-display">Aprillia Dwi Saputri, S.H.</div>
@@ -486,7 +486,7 @@
                 <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="160">
                     <div class="vol-card">
                         <div class="vol-img-wrap">
-                            <img src="{{ asset('images/Rafki.png') }}" alt="Rafki Fauzan">
+                            <img src="{{ asset('media/Rafki.png') }}" alt="Rafki Fauzan">
                         </div>
                         <div class="vol-overlay">
                             <div class="fw-bold font-display">Rafki Fauzan</div>
@@ -499,7 +499,7 @@
                 <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="240">
                     <div class="vol-card">
                         <div class="vol-img-wrap">
-                            <img src="{{ asset('images/Sun.png') }}" alt="M. Sun Fauzy Muhajir">
+                            <img src="{{ asset('media/Sun.png') }}" alt="M. Sun Fauzy Muhajir">
                         </div>
                         <div class="vol-overlay">
                             <div class="fw-bold font-display">M. Sun Fauzy Muhajir</div>
@@ -512,7 +512,7 @@
                 <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="320">
                     <div class="vol-card">
                         <div class="vol-img-wrap">
-                            <img src="{{ asset('images/Malik.png') }}" alt="Malik Adnan">
+                            <img src="{{ asset('media/Malik.png') }}" alt="Malik Adnan">
                         </div>
                         <div class="vol-overlay">
                             <div class="fw-bold font-display">Malik Adnan</div>
@@ -525,7 +525,7 @@
                 <div class="col-6 col-md-3" data-aos="fade-up" data-aos-delay="400">
                     <div class="vol-card">
                         <div class="vol-img-wrap">
-                            <img src="{{ asset('images/Pikri.JPG') }}" alt="Fikri Ardian">
+                            <img src="{{ asset('media/Pikri.JPG') }}" alt="Fikri Ardian">
                         </div>
                         <div class="vol-overlay">
                             <div class="fw-bold font-display">Fikri Ardian</div>
@@ -547,7 +547,7 @@
                 <p class="mb-4 opacity-90">Hubungi Kami atau langsung ajukan permohonan HKI secara daring sekarang.</p>
                 <div class="d-flex flex-wrap justify-content-center gap-3">
                     <a href="{{ url('/formulir-pendaftaran') }}" class="btn-cta"><i class="bi bi-send-fill"></i> Form Pendaftaran</a>
-                    <a href="{{ url('/https://wa.me/6285708583094') }}" class="btn-hw-outline"><i class="fa-brands fa-whatsapp"></i> Pusat bantuan</a>
+                    <a href="https://wa.me/6285708583094" class="btn-hw-outline"><i class="fa-brands fa-whatsapp"></i> Pusat bantuan</a>
                 </div>
             </div>
         </div>

@@ -145,7 +145,7 @@
 @section('content')
     <!-- Hero Banner Utama -->
     <div class="hero-banner">
-        <img src="{{ asset('images/banner2fix.jpeg') }}" alt="Gedung UNIDA Gontor">
+        <img src="{{ asset('media/banner2fix.jpeg') }}" alt="Gedung UNIDA Gontor">
     </div>
 
     <h1 class="page-title">Sejarah Sentra HKI UNIDA Gontor</h1>
@@ -167,7 +167,7 @@
     <!-- SHOWCASE FOTO BERSAMA TIM SENTRA HKI (FULL UTUH) -->
     <div class="team-photo-container">
         <div class="team-photo-wrap">
-            <img src="{{ asset('images/foto-bareng.JPG') }}" alt="Foto Tim Pengurus Sentra HKI UNIDA Gontor">
+            <img src="{{ asset('media/foto-bareng.JPG') }}" alt="Foto Tim Pengurus Sentra HKI UNIDA Gontor">
         </div>
         <div class="team-photo-caption">
             <i class="fa-solid fa-users"></i> Tim Pengurus dan Pengelola Sentra Kekayaan Intelektual (HKI) Universitas Darussalam Gontor

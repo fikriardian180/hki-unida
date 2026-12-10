@@ -334,7 +334,7 @@
     <nav class="navbar navbar-expand-lg navbar-hw fixed-top" id="mainNav">
         <div class="container">
             <a class="hw-logo" href="{{ url('/') }}">
-                <img src="{{ asset('images/logo-hki.png') }}" alt="Logo Sentra HKI UNIDA">
+                <img src="{{ asset('media/logo-hki.png') }}" alt="Logo Sentra HKI UNIDA">
                 <span>Sentra HKI <span class="dot">UNIDA</span></span>
             </a>
 
@@ -474,7 +474,7 @@
 
             <hr class="border-secondary my-4">
             <div class="text-center small">
-                &copy; {{ date('Y') }} Sentra HKI UNIDA Gontor. All Rights Reserved. <strong>v1.2.4</strong>
+                &copy; {{ date('Y') }} Sentra HKI UNIDA Gontor. All Rights Reserved. <strong>v1.2.5</strong>
             </div>
         </div>
     </footer>
