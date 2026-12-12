@@ -240,7 +240,7 @@
             </tbody>
         </table>
     </div>
-    <p class="description"><strong>*Update 1 Agustus 2026</strong></p>
+    <p class="description"><strong>*Update 12 Desember 2026</strong></p>
     <ul class="custom-list">
         <li>Catatan: Biaya di atas <strong>dapat berubah sewaktu-waktu mengikuti ketentuan pemerintah.</strong></li>
         <li>Pembayaran dilakukan setelah melengkapi semua Persyaratan yang diperlukan dan Mengunggahnya di Formulir pendaftaran.</li>
