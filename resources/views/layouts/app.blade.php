@@ -423,7 +423,7 @@
             <div class="row g-4">
                 <div class="col-lg-4">
                     <a class="hw-logo text-white" href="{{ url('/') }}">
-                        <img src="{{ asset('images/logo-hki.png') }}" alt="Logo Sentra HKI UNIDA">
+                        <img src="{{ asset('media/logo-hki.png') }}" alt="Logo Sentra HKI UNIDA">
                         <span>Sentra HKI <span class="dot">UNIDA</span></span>
                     </a>
                     <p class="mt-3 small lh-lg">

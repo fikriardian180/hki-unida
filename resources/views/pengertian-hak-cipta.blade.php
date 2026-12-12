@@ -233,9 +233,9 @@
             <tbody>
                 <tr>
                     <td style="text-align: center;">1</td>
-                    <td>Biaya Pendaftaran % Administrasi Hak Cipta</td>
-                    <td>Rp 400.000</td>
-                    <td>Rp 500.000</td>
+                    <td>Biaya Pendaftaran & Administrasi Hak Cipta</td>
+                    <td>Rp 150.000</td>
+                    <td>Rp 300.000</td>
                 </tr>
             </tbody>
         </table>
