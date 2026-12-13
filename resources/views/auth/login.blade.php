@@ -362,7 +362,7 @@
     <!-- RIGHT FORM -->
     <div class="form-side">
         <div class="form-inner">
-            <img src="{{ asset('images/logo-hki.png') }}" alt="Logo HKI" class="brand-logo">
+            <img src="{{ asset('media/logo-hki.png') }}" alt="Logo HKI" class="brand-logo">
             <h1>Selamat Datang!</h1>
             <p class="subtitle">Masukan identitas anda untuk akses dashboard</p>
 
