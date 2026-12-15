@@ -199,13 +199,19 @@
                 <tr>
                     <td style="text-align: center;">1</td>
                     <td>Pendaftaran & Pencatatan Merek</td>
-                    <td>Rp 1.500.000</td>
+                    <td>Rp 1.000.000</td>
                     <td>Rp 3.500.000</td>
+                </tr>
+                <tr>
+                    <td style="text-align: center;">2</td>
+                    <td>Merek Kolektif</td>
+                    <td>Rp 1.400.000</td>
+                    <td>Rp 3.800.000</td>
                 </tr>
             </tbody>
         </table>
     </div>
-    <p class="description"><strong>*Update 12 Desember 2026</strong></p>
+    <p class="description"><strong>*Update 15 Desember 2026</strong></p>
     <ul class="custom-list">
         <li>Catatan: Biaya di atas <strong>dapat berubah sewaktu-waktu mengikuti ketentuan pemerintah.</strong></li>
         <li>Pembayaran dilakukan setelah melengkapi semua Persyaratan yang diperlukan dan Mengunggahnya di Formulir pendaftaran.</li>

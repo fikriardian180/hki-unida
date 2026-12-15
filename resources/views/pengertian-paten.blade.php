@@ -257,18 +257,18 @@
                     <td style="text-align: center;">1</td>
                     <td>Pendaftaran Paten Sederhana</td>
                     <td>Rp 1.750.000</td>
-                    <td>Rp 2.750.000</td>
+                    <td>Rp 1.450.000</td>
                 </tr>
                 <tr>
                     <td style="text-align: center;">2</td>
                     <td>Pendaftaran Paten</td>
-                    <td>Rp 6.450.000</td>
-                    <td>Rp 7.450.000</td>
+                    <td>Rp 4.850.000</td>
+                    <td>Rp 5.750.000</td>
                 </tr>
             </tbody>
         </table>
     </div>
-    <p class="description"><strong>*Update 12 Desember 2026</strong></p>
+    <p class="description"><strong>*Update 15 Desember 2026</strong></p>
     <ul class="custom-list">
         <li>Catatan: Biaya di atas <strong>dapat berubah sewaktu-waktu mengikuti ketentuan pemerintah.</strong></li>
         <li>Pembayaran dilakukan setelah melengkapi semua Persyaratan yang diperlukan dan Mengunggahnya di Formulir pendaftaran.</li>

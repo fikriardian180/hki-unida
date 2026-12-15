@@ -235,12 +235,12 @@
                     <td style="text-align: center;">1</td>
                     <td>Biaya Pendaftaran & Administrasi Hak Cipta</td>
                     <td>Rp 150.000</td>
-                    <td>Rp 300.000</td>
+                    <td>Rp 250.000</td>
                 </tr>
             </tbody>
         </table>
     </div>
-    <p class="description"><strong>*Update 12 Desember 2026</strong></p>
+    <p class="description"><strong>*Update 15 Desember 2026</strong></p>
     <ul class="custom-list">
         <li>Catatan: Biaya di atas <strong>dapat berubah sewaktu-waktu mengikuti ketentuan pemerintah.</strong></li>
         <li>Pembayaran dilakukan setelah melengkapi semua Persyaratan yang diperlukan dan Mengunggahnya di Formulir pendaftaran.</li>
